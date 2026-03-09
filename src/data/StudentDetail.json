@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "Name": "Aisha",
+    "Regno": "710724244057",
+    "Department": "CSBS",
+    "Year": "1"
+  },
+  {
+    "id": 2,
+    "Name": "Rahul",
+    "Regno": "710724244058",
+    "Department": "CSBS",
+    "Year": "2"
+  },
+  {
+    "id": 3,
+    "Name": "Meera",
+    "Regno": "710724244059",
+    "Department": "CSBS",
+    "Year": "3"
+  },
+  {
+    "id": 4,
+    "Name": "Arjun",
+    "Regno": "710724244060",
+    "Department": "CSBS",
+    "Year": "4"
+  }
+]
